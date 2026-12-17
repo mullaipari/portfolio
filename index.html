@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mullai P | Full Stack Developer &amp; UI/UX Developer</title>
+  <meta name="description" content="Portfolio of Mullai P — Full Stack Developer & UI/UX Developer building modern, scalable web applications." />
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons (used only as small UI accents, never as content images) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-text">MP<span class="loader-dot">.</span></div>
+    </div>
+  </div>
+
+  <!-- ===================== SCROLL PROGRESS BAR ===================== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===================== CURSOR EFFECTS ===================== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===================== BACKGROUND LAYERS ===================== -->
+  <canvas id="starCanvas" class="bg-canvas star-canvas"></canvas>
+  <canvas id="particleCanvas" class="bg-canvas particle-canvas"></canvas>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">M<span class="grad-text">.P</span></a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active-link" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About Me</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#certificates" class="nav-link" data-section="certificates">Certificates</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HOME / HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="hero-inner">
+      <!-- Left: identity & intro -->
+      <div class="hero-content">
+        <p class="hero-eyebrow fade-in-up">Welcome to my portfolio</p>
+        <h1 class="hero-name fade-in-up delay-1">
+          Hi, I'm <span class="grad-text animated-gradient-text">MULLAI P</span>
+        </h1>
+        <h2 class="hero-title fade-in-up delay-2">
+          <span id="typedText"></span><span class="typing-cursor">|</span>
+        </h2>
+        <p class="hero-desc fade-in-up delay-3">
+          A passionate Full Stack Developer and UI/UX Designer who builds responsive,
+          modern, and scalable web applications — blending clean code with
+          thoughtfully designed interfaces.
+        </p>
+
+        <div class="hero-socials fade-in-up delay-4">
+          <a href="https://github.com/mullaipari" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/mullai-p" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:mullaipari14@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: action buttons -->
+      <div class="hero-actions fade-in-up delay-5">
+        <a href="https://drive.google.com/file/d/1XjbgWD1FYc-N5C862QJ_7rJzx3XGvdTU/view?usp=sharing" class="btn btn-primary btn-block ripple" download>
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline btn-block ripple">
+          <i class="fa-solid fa-paper-plane"></i> Contact Me
+        </a>
+        <div class="hero-actions-glow"></div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT ME ===================== -->
+  <section class="section" id="about">
+    <div class="section-container">
+      <p class="section-eyebrow reveal">Get To Know Me</p>
+      <h2 class="section-title reveal">About <span class="grad-text">Me</span></h2>
+
+      <div class="glass-card about-card reveal-up">
+        <div class="about-card-glow"></div>
+
+        <p class="about-bio">
+          A passionate Full Stack Developer and UI/UX Designer with experience in
+          building responsive, modern, and user-friendly web applications. Skilled in
+          designing attractive interfaces and developing scalable web solutions with
+          clean code.
+        </p>
+
+        <div class="about-details">
+          <div class="about-detail-item">
+            <div class="about-detail-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+              <span class="detail-label">Education</span>
+              <span class="detail-value">B.E in Computer Science &amp; Engineering</span>
+              <span class="detail-value">A.V.C College Of Engineering</span><br>
+              <span class="detail-value">2023-2027</span><br>
+              <span class="detail-value"> CGPA : 8.02</span>
+
+            </div>
+          </div>
+          <div class="about-detail-item">
+            <div class="about-detail-icon"><i class="fa-solid fa-flag-checkered"></i></div>
+            <div>
+              <span class="detail-label">Career Goal</span>
+              <span class="detail-value">To secure a Full Stack Developer position where I can utilize my knowledge of HTML, CSS, JavaScript, React, Node.js, Express.js, MySQL, and MongoDB to develop scalable web applications while continuously improving my technical and professional skills.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="section-container">
+      <p class="section-eyebrow reveal">What I Work With</p>
+      <h2 class="section-title reveal">My <span class="grad-text">Skills</span></h2>
+
+      <div class="skills-grid">
+
+        <div class="glass-card skill-card floating reveal-up">
+          <span class="skill-tag">Language</span>
+          <i class="fa-brands fa-html5 skill-icon"></i>
+          <h3>HTML</h3>
+          <div class="progress-track"><div class="progress-fill" data-percent="95"></div></div>
+          <span class="progress-percent">95%</span>
+        </div>
+
+        <div class="glass-card skill-card floating reveal-up delay-1">
+          <span class="skill-tag">Language</span>
+          <i class="fa-brands fa-css3-alt skill-icon"></i>
+          <h3>CSS</h3>
+          <div class="progress-track"><div class="progress-fill" data-percent="92"></div></div>
+          <span class="progress-percent">92%</span>
+        </div>
+
+        <div class="glass-card skill-card floating reveal-up delay-2">
+          <span class="skill-tag">Language</span>
+          <i class="fa-brands fa-js skill-icon"></i>
+          <h3>JavaScript</h3>
+          <div class="progress-track"><div class="progress-fill" data-percent="80"></div></div>
+          <span class="progress-percent">80%</span>
+        </div>
+
+        <div class="glass-card skill-card floating reveal-up">
+          <span class="skill-tag">Frontend</span>
+          <i class="fa-brands fa-react skill-icon"></i>
+          <h3>React</h3>
+          <div class="progress-track"><div class="progress-fill" data-percent="50"></div></div>
+          <span class="progress-percent">50%</span>
+        </div>
+
+        <div class="glass-card skill-card floating reveal-up delay-1">
+          <span class="skill-tag">Backend</span>
+          <i class="fa-brands fa-node-js skill-icon"></i>
+          <h3>Node.js</h3>
+          <div class="progress-track"><div class="progress-fill" data-percent="90"></div></div>
+          <span class="progress-percent">90%</span>
+        </div>
+
+        <div class="glass-card skill-card floating reveal-up delay-2">
+          <span class="skill-tag">Database</span>
+          <i class="fa-solid fa-database skill-icon"></i>
+          <h3>MySQL</h3>
+          <div class="progress-track"><div class="progress-fill" data-percent="90"></div></div>
+          <span class="progress-percent">90%</span>
+        </div>
+
+        <div class="glass-card skill-card floating reveal-up">
+          <span class="skill-tag">Database</span>
+          <i class="fa-solid fa-leaf skill-icon"></i>
+          <h3>MongoDB</h3>
+          <div class="progress-track"><div class="progress-fill" data-percent="83"></div></div>
+          <span class="progress-percent">83%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="section-container">
+      <p class="section-eyebrow reveal">My Work</p>
+      <h2 class="section-title reveal">Featured <span class="grad-text">Projects</span></h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card glass-card tilt-card reveal-up">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <h3>Student Passport Authentication</h3>
+            <p>Secure authentication system for student passport management with user login and verification.</p>
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>Express.js</span><span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mullaipari/Student_passport_authentication.git" class="btn-mini"><i class="fa-brands fa-github"></i> GitHub</a> >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal-up delay-1">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <h3>E-Commerce Website</h3>
+            <p>Responsive online shopping website with product browsing, cart functionality, and a modern user interface.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mullaipari/CodeAlpha_task-1.git" class="btn-mini"><i class="fa-brands fa-github"></i> GitHub</a>
+          
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal-up delay-2">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <h3>Student Management System</h3>
+            <p>Student record management system supporting Create, Read, Update, and Delete operations.</p>
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mullaipari/Student_management_system.git" class="btn-mini"><i class="fa-brands fa-github"></i> GitHub</a>
+          
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal-up">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <h3>Task Manager UI/UX</h3>
+            <p>Modern task management dashboard designed in Figma with a clean and intuitive user experience.</p>
+            <div class="project-tags">
+              <span>Figma</span><span>UI/UX Design</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mullaipari/Task-manager-web-application.git" class="btn-mini"><i class="fa-brands fa-figma"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal-up delay-1">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <h3>Social Media Website</h3>
+            <p>Responsive social media platform with authentication, posts, likes, and comments.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mullaipari/CodeAlpha_task-2.git" class="btn-mini"><i class="fa-brands fa-github"></i> GitHub</a>
+              
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATES ===================== -->
+  <section class="section" id="certificates">
+    <div class="section-container">
+      <p class="section-eyebrow reveal">Recognition</p>
+      <h2 class="section-title reveal">My <span class="grad-text">Certificates</span></h2>
+
+      <div class="certificates-grid">
+
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-ribbon"><i class="fa-solid fa-award"></i></div>
+          <h3>Full Stack Development Internship</h3>
+          <p class="cert-org"> CodeAlpha</p>
+          <p class="cert-date">Issued 11 July 2026</p>
+          <a href="https://drive.google.com/file/d/1KxaN0gITXEFhex-PFCDz3DwTtCWwNCAb/view?usp=drivesdk" class="btn-mini btn-mini-primary cert-btn">View Certificate</a>
+        </div>
+
+        <div class="cert-card glass-card reveal-up delay-1">
+          <div class="cert-ribbon"><i class="fa-solid fa-award"></i></div>
+          <h3>MernStack Internship</h3>
+          <p class="cert-org">LiveWire</p>
+          <p class="cert-date">Issued 29 June 2026</p>
+          <a href="https://drive.google.com/file/d/1GU9ej1l9OUJm4QxzuQMdO5zUoqaGiGgJ/view?usp=drivesdk" class="btn-mini btn-mini-primary cert-btn">View Certificate</a>
+        </div>
+
+        <div class="cert-card glass-card reveal-up delay-2">
+          <div class="cert-ribbon"><i class="fa-solid fa-award"></i></div>
+          <h3> Big Data</h3>
+          <p class="cert-org">Infosys SprinBoard</p>
+          <p class="cert-date">Issued 25 April 2026</p>
+          <a href="https://drive.google.com/file/d/1mIIoxxH_-rnV8MumrBNFv2cSKEx4X32r/view?usp=drivesdk" class="btn-mini btn-mini-primary cert-btn">View Certificate</a>
+        </div>
+
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-ribbon"><i class="fa-solid fa-award"></i></div>
+          <h3>
+            IBM- Backend Development with Node.js
+          </h3>
+          <p class="cert-org">IBM</p>
+          <p class="cert-date">Issued 4 Jan 2026</p>
+          <a href="https://drive.google.com/file/d/1wpso6nY9BqbJNa60gX_Z8mqAkMVwUHFn/view?usp=drivesdk" class="btn-mini btn-mini-primary cert-btn">View Certificate</a>
+        </div>
+
+        <div class="cert-card glass-card reveal-up delay-1">
+          <div class="cert-ribbon"><i class="fa-solid fa-award"></i></div>
+          <h3>Ethical Hacking</h3>
+          <p class="cert-org">NPTEL</p>
+          <p class="cert-date">Issued November 2025</p>
+          <a href="https://drive.google.com/file/d/1RC2xrJQ-AHLcSb4LUQvx8I_l3J0RD1bl/view?usp=drivesdk" class="btn-mini btn-mini-primary cert-btn">View Certificate</a>
+        </div>
+
+        <div class="cert-card glass-card reveal-up delay-2">
+          <div class="cert-ribbon"><i class="fa-solid fa-award"></i></div>
+          <h3>Introduction to Databse System </h3>
+          <p class="cert-org">NPTEL</p>
+          <p class="cert-date">Issued May 2025</p>
+          <a href="https://drive.google.com/file/d/14rw0O7HcEVWHAFWYQlmid4iJ0XhnnUqD/view?usp=drivesdk" class="btn-mini btn-mini-primary cert-btn">View Certificate</a>
+        </div>
+
+        <div class="cert-card glass-card reveal-up delay-2">
+          <div class="cert-ribbon"><i class="fa-solid fa-award"></i></div>
+          <h3>MongoDb Courses </h3>
+          <p class="cert-org">MongoDb</p>
+          <p class="cert-date">Issued 23 july 2024</p>
+          <a href="https://drive.google.com/file/d/137eCcjSjjaSnrtZjcue1UbEl7BZzMo-5/view?usp=sharing" class="btn-mini btn-mini-primary cert-btn">View Certificate</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="section-container">
+      <p class="section-eyebrow reveal">Get In Touch</p>
+      <h2 class="section-title reveal">Let's Build Something <span class="grad-text">Great</span></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-lead">
+            Have a project in mind or just want to say hello? My inbox is always open —
+            I'll get back to you within a day or two.
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">mullaipari14@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Remote / Worldwide</span>
+            </div>
+          </div>
+
+          <div class="hero-socials contact-socials">
+            <a href="https://github.com/mullaipari" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/mullai-p" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mullaipari14@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card reveal-right" id="contactForm" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" name="name" required placeholder=" " />
+            <label for="name">Your Name</label>
+            <span class="form-line"></span>
+          </div>
+
+          <div class="form-group">
+            <input type="email" id="email" name="email" required placeholder=" " />
+            <label for="email">Your Email</label>
+            <span class="form-line"></span>
+          </div>
+
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" required placeholder=" " />
+            <label for="subject">Subject</label>
+            <span class="form-line"></span>
+          </div>
+
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+            <span class="form-line"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary ripple form-submit">
+            <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+          </button>
+
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Mullai P .Crafted with <i class="fa-solid fa-heart"></i> and lots of coffee.</p>
+  </footer>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
